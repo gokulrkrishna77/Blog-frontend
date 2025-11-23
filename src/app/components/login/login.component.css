@@ -1,0 +1,14 @@
+/* src/app/components/login/login.component.css */
+.error {
+  color: red;
+  margin-bottom: 8px;
+}
+
+.register-link {
+  margin-top: 8px;
+}
+
+.register-link a {
+  color: var(--primary);
+  cursor: pointer;
+}

@@ -1,0 +1,10 @@
+/* src/app/components/edit-post/edit-post.component.css */
+.error {
+  color: red;
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+}

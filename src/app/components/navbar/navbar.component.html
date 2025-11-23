@@ -1,0 +1,10 @@
+<nav>
+  <a routerLink="/home" *ngIf="auth.isLoggedIn()">Home</a>
+  <a routerLink="/create" *ngIf="auth.isLoggedIn()">Create</a>
+  <a routerLink="/my-posts" *ngIf="auth.isLoggedIn()">My Posts</a>
+
+  <span style="flex:1"></span>
+
+
+  <a (click)="logout()" *ngIf="auth.isLoggedIn()">Logout</a>
+</nav>

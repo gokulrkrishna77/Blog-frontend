@@ -1,0 +1,11 @@
+/* src/app/components/post-list/post-list.component.css */
+.post-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.content {
+  white-space: pre-line; /* keeps line breaks but shows full text */
+}

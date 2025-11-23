@@ -1,0 +1,21 @@
+<!-- src/app/components/edit-post/edit-post.component.html -->
+
+<h2>Edit Post</h2>
+
+<div class="card">
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <form (ngSubmit)="submit()">
+    <label>Title</label>
+    <input name="title" [(ngModel)]="model.title" />
+
+    <label>Content</label>
+    <textarea
+      name="content"
+      rows="8"
+      [(ngModel)]="model.content">
+    </textarea>
+
+    <button type="submit">Save Changes</button>
+  </form>
+</div>

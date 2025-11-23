@@ -1,0 +1,20 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { MyPostsComponent } from './my-posts.component';
+
+describe('MyPostsComponent', () => {
+  let component: MyPostsComponent;
+  let fixture: ComponentFixture<MyPostsComponent>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      declarations: [MyPostsComponent]
+    }).compileComponents();
+
+    fixture = TestBed.createComponent(MyPostsComponent);
+    component = fixture.componentInstance;
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});
